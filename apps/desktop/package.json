@@ -1,0 +1,14 @@
+{
+  "name": "@fug/desktop",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Fug desktop app (Tauri shell)",
+  "scripts": {
+    "tauri": "tauri",
+    "dev:desktop": "tauri dev",
+    "bundle": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1"
+  }
+}

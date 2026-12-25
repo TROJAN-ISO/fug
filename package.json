@@ -1,0 +1,25 @@
+{
+  "name": "fug",
+  "private": true,
+  "description": "Fug: local-first, zero-knowledge password manager (monorepo root)",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "rust:check": "cargo fmt --all --check && cargo clippy --workspace --all-targets -- -D warnings && cargo test --workspace",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm build && pnpm rust:check"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3",
+    "turbo": "2.11.17",
+    "typescript": "6.0.3"
+  }
+}

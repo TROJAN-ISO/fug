@@ -1,0 +1,3 @@
+{
+  "extends": "@fug/config/tsconfig/library.json"
+}

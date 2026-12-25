@@ -1,0 +1,9 @@
+pnpm-lock.yaml
+fug-setup
+target/
+**/.next/
+**/out/
+**/dist/
+**/.turbo/
+apps/desktop/src-tauri/gen/
+apps/desktop/src-tauri/icons/

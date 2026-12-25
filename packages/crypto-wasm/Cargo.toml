@@ -1,0 +1,18 @@
+[package]
+name = "fug-crypto-wasm"
+description = "WebAssembly bindings exposing fug-crypto-core to the browser. Phase 0: empty."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+# Phase 1: add wasm-bindgen and build with wasm-pack (target: web) into an @fug/crypto-wasm npm package.
+[dependencies]
+fug-crypto-core = { path = "../crypto-core" }
+
+[lints]
+workspace = true

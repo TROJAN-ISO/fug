@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+out/
+.next/
+target/
+*.tsbuildinfo
+next-env.d.ts
+apps/desktop/src-tauri/gen/
+
+# Tooling caches
+.turbo/
+coverage/
+.eslintcache
+
+# Environment: only the template is committed
+.env
+.env.*
+!.env.example
+
+# Vault data must never be committed (encrypted or not)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.fugvault
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
